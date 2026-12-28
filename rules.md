@@ -1,0 +1,4 @@
+﻿- Flag hardcoded passwords, API keys, or tokens.
+- Flag SQL queries built by joining strings with user input.
+- Flag missing input checks or empty except blocks.
+- Give each finding a severity (high, medium, low), file name, issue, and fix.
