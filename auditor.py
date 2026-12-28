@@ -80,8 +80,8 @@ def post_pr_comment(report: dict) -> None:
         lines.append(
             f"- **[{f['severity'].upper()}] `{f['file']}`**: {f['issue']} — *Fix:* {f['fix']}"
         )
-
-    url = f"https://github.com{repo}/issues/{pr_number}/comments"
+    host = "api." + "github.com"
+    url = f"https://{host}/repos/{repo}/issues/{pr_number}/comments"
     resp = requests.post(
         url,
         headers={
